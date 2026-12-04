@@ -2,32 +2,34 @@
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: HivePress 1.8.3\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/hivepress\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-20T18:18:57+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-04T17:16:36+00:00\n"
+"Project-Id-Version: HivePress 1.8.4\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/hivepress\n"
 "X-Domain: hivepress\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
 #. Author of the plugin
-#: hivepress.php
+#: hivepress.php:3
+#: hivepress.php:9
 msgid "HivePress"
 msgstr ""
 
 #. Plugin URI of the plugin
 #. Author URI of the plugin
-#: hivepress.php
+#: hivepress.php:4
+#: hivepress.php:10
 msgid "https://hivepress.io/"
 msgstr ""
 
 #. Description of the plugin
-#: hivepress.php
+#: hivepress.php:5
 msgid "Multipurpose directory, listing & classifieds plugin."
 msgstr ""
 
@@ -54,87 +56,86 @@ msgstr ""
 msgid "User Registration Form"
 msgstr ""
 
-#: includes/components/class-admin.php:162
+#: includes/components/class-admin.php:138
 #: templates/admin/themes.php:6
 msgid "Themes"
 msgstr ""
 
-#: includes/components/class-admin.php:163
+#: includes/components/class-admin.php:139
 #: templates/admin/extensions.php:6
 msgid "Extensions"
 msgstr ""
 
-#: includes/components/class-admin.php:1045
+#: includes/components/class-admin.php:1022
 msgctxt "plural"
 msgid "All"
 msgstr ""
 
-#: includes/components/class-admin.php:1050
+#: includes/components/class-admin.php:1027
 msgctxt "plural"
 msgid "Installed"
 msgstr ""
 
-#: includes/components/class-admin.php:1811
+#: includes/components/class-admin.php:1794
 #: includes/configs/strings.php:16
 #: templates/admin/settings.php:6
 msgid "Settings"
 msgstr ""
 
 #. translators: 1: settings URL, 2: unlicensed products.
-#: includes/components/class-admin.php:1910
+#: includes/components/class-admin.php:1893
 #, php-format
 msgid "Please <a href=\"%1$s\">add the license keys</a> for the installed premium HivePress themes and extensions to keep receiving security and feature updates: %2$s."
 msgstr ""
 
 #. translators: %s: themes URL.
-#: includes/components/class-admin.php:1925
+#: includes/components/class-admin.php:1908
 #, php-format
 msgid "The current theme doesn't declare HivePress support, if you notice any styling issues please consider using one of the <a href=\"%s\">official themes</a> instead."
 msgstr ""
 
 #. translators: %s: link URL.
-#: includes/components/class-admin.php:1938
+#: includes/components/class-admin.php:1921
 #, php-format
 msgid "It's been more than 2 weeks since you installed HivePress, that's awesome! If you find it useful, please leave a review on <a href=\"%s\" target=\"_blank\">WordPress.org</a> to help us spread the word."
 msgstr ""
 
 #. translators: %s: link URL.
-#: includes/components/class-admin.php:1953
+#: includes/components/class-admin.php:1936
 #, php-format
 msgid "Great start with HivePress! Check out our <a href=\"%1$s\">premium themes</a> and <a href=\"%2$s\">extensions</a> for more tailored design and functionality."
 msgstr ""
 
 #. translators: %s: terms URL.
-#: includes/components/class-admin.php:1967
+#: includes/components/class-admin.php:1950
 #, php-format
 msgid "Help us make HivePress better by sharing <a href=\"%s\" target=\"_blank\">non-sensitive usage data</a> or dismiss this notice to opt out."
 msgstr ""
 
-#. translators: %s: terms URL.
-#: includes/components/class-admin.php:1967
+#: includes/components/class-admin.php:1950
 msgid "Share Usage Data"
 msgstr ""
 
 #. translators: %s: link URL.
-#: includes/components/class-admin.php:1979
+#: includes/components/class-admin.php:1962
 #, php-format
 msgid "Have you already launched this website? Please submit it to the <a href=\"%s\" target=\"_blank\">HivePress Showcase</a> to inspire others."
 msgstr ""
 
 #. translators: %s: link URL.
-#: includes/components/class-admin.php:1992
+#: includes/components/class-admin.php:1975
 #, php-format
 msgid "Are you a developer familiar with HivePress? Join the <a href=\"%s\" target=\"_blank\">HivePress Experts</a> program to regularly get new clients."
 msgstr ""
 
 #. translators: %s: plugin name.
-#: includes/components/class-admin.php:2124
+#: includes/components/class-admin.php:2107
 #, php-format
 msgid "Deactivate %s"
 msgstr ""
 
 #. translators: %s: link URL.
-#: includes/components/class-admin.php:2153
+#: includes/components/class-admin.php:2136
 #, php-format
 msgid "Thanks for using HivePress ❤️ Your <a href=\"%s\" target=\"_blank\">review</a> matters."
 msgstr ""
@@ -323,7 +324,7 @@ msgid "Choose an icon to include in the display format with the %icon% token."
 msgstr ""
 
 #: includes/components/class-attribute.php:1980
-#: includes/configs/meta-boxes.php:131
+#: includes/configs/meta-boxes.php:133
 msgctxt "sort priority"
 msgid "Order"
 msgstr ""
@@ -350,16 +351,20 @@ msgstr ""
 msgid "Manually approve changes"
 msgstr ""
 
-#: includes/components/class-attribute.php:2054
+#: includes/components/class-attribute.php:2048
+msgid "Check this option to send the entry for review each time the attribute value is changed."
+msgstr ""
+
+#: includes/components/class-attribute.php:2055
 msgctxt "attribute"
 msgid "Related"
 msgstr ""
 
-#: includes/components/class-attribute.php:2055
+#: includes/components/class-attribute.php:2056
 msgid "Include in related criteria"
 msgstr ""
 
-#: includes/components/class-attribute.php:2056
+#: includes/components/class-attribute.php:2057
 msgid "Check this option if you want this attribute to determine related listings."
 msgstr ""
 
@@ -375,7 +380,7 @@ msgid "Subject"
 msgstr ""
 
 #: includes/components/class-email.php:115
-#: includes/configs/meta-boxes.php:37
+#: includes/configs/meta-boxes.php:38
 msgid "Event"
 msgstr ""
 
@@ -399,7 +404,7 @@ msgid "Gallery"
 msgstr ""
 
 #: includes/components/class-listing.php:592
-#: includes/configs/meta-boxes.php:78
+#: includes/configs/meta-boxes.php:80
 #: includes/models/class-listing.php:96
 #: templates/listing/view/listing-featured-badge.php:7
 msgctxt "listing"
@@ -407,7 +412,7 @@ msgid "Featured"
 msgstr ""
 
 #: includes/components/class-listing.php:596
-#: includes/configs/meta-boxes.php:71
+#: includes/configs/meta-boxes.php:73
 #: includes/models/class-listing.php:102
 #: templates/listing/view/listing-verified-badge.php:7
 msgctxt "listing"
@@ -444,8 +449,8 @@ msgid "Please check your email to activate your account."
 msgstr ""
 
 #: includes/components/class-user.php:273
-#: includes/configs/settings.php:336
-#: includes/configs/settings.php:381
+#: includes/configs/settings.php:339
+#: includes/configs/settings.php:384
 #: includes/models/class-user.php:48
 msgid "Username"
 msgstr ""
@@ -502,26 +507,34 @@ msgctxt "size"
 msgid "large"
 msgstr ""
 
-#: includes/configs/meta-boxes.php:85
+#: includes/configs/meta-boxes.php:22
+msgid "Choose a page to override its default layout with this template."
+msgstr ""
+
+#: includes/configs/meta-boxes.php:39
+msgid "Choose an event to override its default email notification with this one."
+msgstr ""
+
+#: includes/configs/meta-boxes.php:87
 msgid "Featuring Date"
 msgstr ""
 
-#: includes/configs/meta-boxes.php:141
+#: includes/configs/meta-boxes.php:143
 msgid "Display subcategories instead of listings"
 msgstr ""
 
-#: includes/configs/meta-boxes.php:181
+#: includes/configs/meta-boxes.php:183
 msgctxt "vendor"
 msgid "Verified"
 msgstr ""
 
-#: includes/configs/meta-boxes.php:196
+#: includes/configs/meta-boxes.php:198
 #: templates/user/view/user-verified-badge.php:7
 msgctxt "user"
 msgid "Verified"
 msgstr ""
 
-#: includes/configs/meta-boxes.php:197
+#: includes/configs/meta-boxes.php:199
 msgid "Mark this user as verified"
 msgstr ""
 
@@ -532,7 +545,7 @@ msgid "Emails"
 msgstr ""
 
 #: includes/configs/post-types.php:23
-#: includes/configs/settings.php:390
+#: includes/configs/settings.php:393
 #: includes/fields/class-email.php:28
 #: includes/models/class-user.php:56
 msgid "Email"
@@ -611,161 +624,173 @@ msgstr ""
 msgid "Enable gallery preview"
 msgstr ""
 
-#: includes/configs/settings.php:96
+#: includes/configs/settings.php:91
+msgid "Check this option to allow browsing images in search results without opening the page."
+msgstr ""
+
+#: includes/configs/settings.php:97
 #: includes/configs/strings.php:35
 msgid "Enable image zoom"
 msgstr ""
 
-#: includes/configs/settings.php:102
+#: includes/configs/settings.php:103
 msgid "Allow uploading videos"
 msgstr ""
 
-#: includes/configs/settings.php:139
-#: includes/configs/settings.php:154
+#: includes/configs/settings.php:140
+#: includes/configs/settings.php:155
 #: includes/configs/strings.php:46
 msgid "Submission"
 msgstr ""
 
-#: includes/configs/settings.php:144
+#: includes/configs/settings.php:145
 msgid "Submission Terms Page"
 msgstr ""
 
-#: includes/configs/settings.php:171
+#: includes/configs/settings.php:172
 msgid "Reporting"
 msgstr ""
 
-#: includes/configs/settings.php:181
+#: includes/configs/settings.php:182
 #: includes/configs/strings.php:48
 msgid "Expiration"
 msgstr ""
 
-#: includes/configs/settings.php:244
-#: includes/configs/settings.php:329
+#: includes/configs/settings.php:245
+#: includes/configs/settings.php:332
 msgctxt "noun"
 msgid "Display Name"
 msgstr ""
 
-#: includes/configs/settings.php:245
+#: includes/configs/settings.php:246
+msgid "Choose a vendor attribute to display as the vendor name instead of the user name."
+msgstr ""
+
+#: includes/configs/settings.php:247
 msgid "User Name"
 msgstr ""
 
-#: includes/configs/settings.php:289
-#: includes/configs/settings.php:294
-#: includes/configs/settings.php:358
-#: includes/configs/settings.php:373
+#: includes/configs/settings.php:291
+#: includes/configs/settings.php:296
+#: includes/configs/settings.php:361
+#: includes/configs/settings.php:376
 msgid "Registration"
 msgstr ""
 
-#: includes/configs/settings.php:295
+#: includes/configs/settings.php:297
 msgid "Allow direct registration"
 msgstr ""
 
-#: includes/configs/settings.php:305
+#: includes/configs/settings.php:298
+msgid "Check this option to allow users to register as vendors without adding a listing first."
+msgstr ""
+
+#: includes/configs/settings.php:308
 #: includes/configs/strings.php:88
 msgid "Users"
 msgstr ""
 
-#: includes/configs/settings.php:316
+#: includes/configs/settings.php:319
 msgid "Display profiles on the front-end"
 msgstr ""
 
-#: includes/configs/settings.php:322
+#: includes/configs/settings.php:325
 msgid "Display online status for users"
 msgstr ""
 
-#: includes/configs/settings.php:337
+#: includes/configs/settings.php:340
 #: includes/models/class-user.php:77
 msgid "First Name"
 msgstr ""
 
-#: includes/configs/settings.php:338
+#: includes/configs/settings.php:341
 msgid "First Name and First Letter of Last Name"
 msgstr ""
 
-#: includes/configs/settings.php:339
+#: includes/configs/settings.php:342
 #: includes/models/class-user.php:92
 msgid "Last Name"
 msgstr ""
 
-#: includes/configs/settings.php:340
+#: includes/configs/settings.php:343
 msgid "First Letter of First Name and Last Name"
 msgstr ""
 
-#: includes/configs/settings.php:341
+#: includes/configs/settings.php:344
 msgid "Full Name"
 msgstr ""
 
-#: includes/configs/settings.php:363
+#: includes/configs/settings.php:366
 msgid "Registration Terms Page"
 msgstr ""
 
-#: includes/configs/settings.php:364
+#: includes/configs/settings.php:367
 msgid "Choose a page with terms that user has to accept before registering."
 msgstr ""
 
-#: includes/configs/settings.php:374
+#: includes/configs/settings.php:377
 msgid "Allow user registration"
 msgstr ""
 
-#: includes/configs/settings.php:382
+#: includes/configs/settings.php:385
 msgid "Generate username from the email address"
 msgstr ""
 
-#: includes/configs/settings.php:391
+#: includes/configs/settings.php:394
 msgid "Require email address verification"
 msgstr ""
 
-#: includes/configs/settings.php:398
+#: includes/configs/settings.php:401
 msgid "Security"
 msgstr ""
 
-#: includes/configs/settings.php:399
+#: includes/configs/settings.php:402
 msgid "Check this option to block the WordPress back-end access for regular users."
 msgstr ""
 
-#: includes/configs/settings.php:400
+#: includes/configs/settings.php:403
 msgid "Restrict access to the WordPress back-end"
 msgstr ""
 
-#: includes/configs/settings.php:408
+#: includes/configs/settings.php:411
 msgid "Allow users to delete their accounts"
 msgstr ""
 
-#: includes/configs/settings.php:420
+#: includes/configs/settings.php:423
 msgid "Integrations"
 msgstr ""
 
-#: includes/configs/settings.php:430
+#: includes/configs/settings.php:433
 msgid "Protected Forms"
 msgstr ""
 
-#: includes/configs/settings.php:438
+#: includes/configs/settings.php:441
 msgid "Site Key"
 msgstr ""
 
-#: includes/configs/settings.php:462
+#: includes/configs/settings.php:465
 msgid "HivePress Store"
 msgstr ""
 
-#: includes/configs/settings.php:467
+#: includes/configs/settings.php:470
 msgid "Usage Tracking"
 msgstr ""
 
-#: includes/configs/settings.php:468
+#: includes/configs/settings.php:471
 msgid "Allow usage tracking"
 msgstr ""
 
 #. translators: %s: terms URL.
-#: includes/configs/settings.php:470
+#: includes/configs/settings.php:473
 #, php-format
 msgid "Check this option to allow tracking <a href=\"%s\" target=\"_blank\">non-sensitive usage data</a> and help us make HivePress better."
 msgstr ""
 
-#: includes/configs/settings.php:476
+#: includes/configs/settings.php:479
 msgid "License Keys"
 msgstr ""
 
-#: includes/configs/settings.php:477
+#: includes/configs/settings.php:480
 msgid "Please enter the license keys for purchased themes and extensions, each key on a new line."
 msgstr ""
 
@@ -1542,7 +1567,7 @@ msgid "No attributes found."
 msgstr ""
 
 #: includes/configs/strings.php:229
-#: includes/fields/class-attachment-upload.php:64
+#: includes/fields/class-attachment-upload.php:71
 msgid "Attachment"
 msgstr ""
 
@@ -1564,7 +1589,7 @@ msgstr ""
 
 #. translators: %s: files number.
 #: includes/controllers/class-attachment.php:167
-#: includes/fields/class-attachment-upload.php:361
+#: includes/fields/class-attachment-upload.php:387
 #, php-format
 msgid "Only up to %s files can be uploaded."
 msgstr ""
@@ -1574,6 +1599,13 @@ msgstr ""
 #: includes/fields/class-file.php:83
 #, php-format
 msgid "Only %s files are allowed."
+msgstr ""
+
+#. translators: %s: file size.
+#: includes/controllers/class-attachment.php:186
+#: includes/fields/class-attachment-upload.php:385
+#, php-format
+msgid "The file size must not exceed %s."
 msgstr ""
 
 #: includes/controllers/class-listing.php:194
@@ -1744,44 +1776,46 @@ msgid "A new vendor profile has been registered, click on the following link to 
 msgstr ""
 
 #: includes/fields/class-attachment-select.php:36
-#: includes/fields/class-attachment-upload.php:123
+#: includes/fields/class-attachment-upload.php:138
 msgid "Select File"
 msgstr ""
 
-#: includes/fields/class-attachment-upload.php:68
+#: includes/fields/class-attachment-upload.php:75
 #: includes/fields/class-checkbox.php:48
 msgid "Caption"
 msgstr ""
 
-#: includes/fields/class-attachment-upload.php:75
+#: includes/fields/class-attachment-upload.php:82
 msgid "File Types"
 msgstr ""
 
-#: includes/fields/class-attachment-upload.php:83
+#: includes/fields/class-attachment-upload.php:90
+msgid "Maximum File Size (MB)"
+msgstr ""
+
+#: includes/fields/class-attachment-upload.php:91
+msgid "Leave blank to use the maximum size allowed by the server."
+msgstr ""
+
+#: includes/fields/class-attachment-upload.php:98
 msgctxt "attachment"
 msgid "Protected"
 msgstr ""
 
-#: includes/fields/class-attachment-upload.php:84
+#: includes/fields/class-attachment-upload.php:99
 msgid "Protect files from direct access"
 msgstr ""
 
-#: includes/fields/class-attachment-upload.php:85
+#: includes/fields/class-attachment-upload.php:100
 msgid "Check this option to add a random, hard-to-guess string to uploaded file names."
 msgstr ""
 
-#: includes/fields/class-attachment-upload.php:121
+#: includes/fields/class-attachment-upload.php:136
 msgid "Select Files"
 msgstr ""
 
-#. translators: %s: file size.
-#: includes/fields/class-attachment-upload.php:359
-#, php-format
-msgid "The file size must not exceed %s."
-msgstr ""
-
-#: includes/fields/class-attachment-upload.php:387
-#: includes/fields/class-attachment-upload.php:389
+#: includes/fields/class-attachment-upload.php:413
+#: includes/fields/class-attachment-upload.php:415
 #: templates/admin/extensions.php:39
 #: templates/admin/themes.php:25
 msgid "Download"
