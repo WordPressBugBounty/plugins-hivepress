@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-11T18:16:01+00:00\n"
-"Project-Id-Version: HivePress 1.8.5\n"
+"POT-Creation-Date: 2026-12-16T23:20:30+00:00\n"
+"Project-Id-Version: HivePress 1.8.6\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/hivepress\n"
 "X-Domain: hivepress\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -164,207 +164,207 @@ msgstr ""
 msgid "No options found."
 msgstr ""
 
-#: includes/components/class-attribute.php:1036
+#: includes/components/class-attribute.php:1039
 msgid "Edit Options"
 msgstr ""
 
-#: includes/components/class-attribute.php:1069
+#: includes/components/class-attribute.php:1072
 msgid "Load options dynamically"
 msgstr ""
 
-#: includes/components/class-attribute.php:1070
+#: includes/components/class-attribute.php:1073
 msgid "Check this option to load dropdown choices while typing instead of all at once."
 msgstr ""
 
-#: includes/components/class-attribute.php:1087
+#: includes/components/class-attribute.php:1090
 msgid "Default Value"
 msgstr ""
 
-#: includes/components/class-attribute.php:1088
+#: includes/components/class-attribute.php:1091
 msgctxt "checkbox"
 msgid "Checked by default"
 msgstr ""
 
-#: includes/components/class-attribute.php:1107
+#: includes/components/class-attribute.php:1110
 msgctxt "attribute"
 msgid "Searchable"
 msgstr ""
 
-#: includes/components/class-attribute.php:1108
+#: includes/components/class-attribute.php:1111
 msgid "Display in the search form"
 msgstr ""
 
-#: includes/components/class-attribute.php:1114
+#: includes/components/class-attribute.php:1117
 msgid "Pages"
 msgstr ""
 
-#: includes/components/class-attribute.php:1115
+#: includes/components/class-attribute.php:1118
 msgid "Create a page for each option"
 msgstr ""
 
-#: includes/components/class-attribute.php:1116
+#: includes/components/class-attribute.php:1119
 msgid "Check this option to enable a category-like page for each attribute option."
 msgstr ""
 
-#: includes/components/class-attribute.php:1133
+#: includes/components/class-attribute.php:1136
 msgid "Field Name"
 msgstr ""
 
-#: includes/components/class-attribute.php:1134
+#: includes/components/class-attribute.php:1137
 msgid "Set the field name used for storing the attribute values."
 msgstr ""
 
-#: includes/components/class-attribute.php:1134
+#: includes/components/class-attribute.php:1137
 msgid "Use lowercase letters, numbers, and underscores only."
 msgstr ""
 
-#: includes/components/class-attribute.php:1371
+#: includes/components/class-attribute.php:1362
 msgctxt "field"
 msgid "requires review"
 msgstr ""
 
-#: includes/components/class-attribute.php:1903
-#: includes/configs/strings.php:221
+#: includes/components/class-attribute.php:1895
+#: includes/configs/strings.php:231
 msgid "Attributes"
 msgstr ""
 
-#: includes/components/class-attribute.php:1912
+#: includes/components/class-attribute.php:1904
 msgctxt "attribute"
 msgid "Editable"
 msgstr ""
 
-#: includes/components/class-attribute.php:1913
+#: includes/components/class-attribute.php:1905
 msgid "Allow front-end editing"
 msgstr ""
 
-#: includes/components/class-attribute.php:1919
-#: includes/components/class-attribute.php:1955
+#: includes/components/class-attribute.php:1911
+#: includes/components/class-attribute.php:1947
 msgid "Field Type"
 msgstr ""
 
-#: includes/components/class-attribute.php:1934
+#: includes/components/class-attribute.php:1926
 msgctxt "attribute"
 msgid "Filterable"
 msgstr ""
 
-#: includes/components/class-attribute.php:1935
+#: includes/components/class-attribute.php:1927
 msgid "Display in the filter form"
 msgstr ""
 
-#: includes/components/class-attribute.php:1941
+#: includes/components/class-attribute.php:1933
 msgctxt "attribute"
 msgid "Indexable"
 msgstr ""
 
-#: includes/components/class-attribute.php:1942
+#: includes/components/class-attribute.php:1934
 msgid "Include in keyword search"
 msgstr ""
 
-#: includes/components/class-attribute.php:1948
+#: includes/components/class-attribute.php:1940
 msgctxt "attribute"
 msgid "Sortable"
 msgstr ""
 
-#: includes/components/class-attribute.php:1949
+#: includes/components/class-attribute.php:1941
 msgid "Display as a sorting option"
 msgstr ""
 
-#: includes/components/class-attribute.php:1969
+#: includes/components/class-attribute.php:1961
 msgid "Areas"
 msgstr ""
 
-#: includes/components/class-attribute.php:1970
+#: includes/components/class-attribute.php:1962
 msgid "Choose the template areas where you want to display this attribute."
 msgstr ""
 
-#: includes/components/class-attribute.php:1976
-#: includes/components/class-attribute.php:1977
-#: includes/components/class-attribute.php:1978
+#: includes/components/class-attribute.php:1968
+#: includes/components/class-attribute.php:1969
+#: includes/components/class-attribute.php:1970
 msgid "Block"
 msgstr ""
 
-#: includes/components/class-attribute.php:1976
-#: includes/components/class-attribute.php:1979
+#: includes/components/class-attribute.php:1968
+#: includes/components/class-attribute.php:1971
 msgctxt "area"
 msgid "primary"
 msgstr ""
 
-#: includes/components/class-attribute.php:1977
-#: includes/components/class-attribute.php:1980
+#: includes/components/class-attribute.php:1969
+#: includes/components/class-attribute.php:1972
 msgctxt "area"
 msgid "secondary"
 msgstr ""
 
-#: includes/components/class-attribute.php:1978
-#: includes/components/class-attribute.php:1981
+#: includes/components/class-attribute.php:1970
+#: includes/components/class-attribute.php:1973
 msgctxt "area"
 msgid "ternary"
 msgstr ""
 
-#: includes/components/class-attribute.php:1979
-#: includes/components/class-attribute.php:1980
-#: includes/components/class-attribute.php:1981
+#: includes/components/class-attribute.php:1971
+#: includes/components/class-attribute.php:1972
+#: includes/components/class-attribute.php:1973
 msgid "Page"
 msgstr ""
 
-#: includes/components/class-attribute.php:1987
+#: includes/components/class-attribute.php:1979
 msgid "Choose an icon for this attribute to include in the display format with the %icon% token."
 msgstr ""
 
-#: includes/components/class-attribute.php:1995
+#: includes/components/class-attribute.php:1987
 msgid "Format"
 msgstr ""
 
-#: includes/components/class-attribute.php:1996
+#: includes/components/class-attribute.php:1988
 msgid "Set the attribute display format."
 msgstr ""
 
-#: includes/components/class-attribute.php:2013
+#: includes/components/class-attribute.php:2005
 msgid "Choose an icon to include in the display format with the %icon% token."
 msgstr ""
 
-#: includes/components/class-attribute.php:2020
+#: includes/components/class-attribute.php:2012
 #: includes/configs/meta-boxes.php:133
 msgctxt "sort priority"
 msgid "Order"
 msgstr ""
 
-#: includes/components/class-attribute.php:2078
+#: includes/components/class-attribute.php:2070
 msgctxt "attribute"
 msgid "Synced"
 msgstr ""
 
-#: includes/components/class-attribute.php:2079
+#: includes/components/class-attribute.php:2071
 msgid "Sync with the vendor field"
 msgstr ""
 
-#: includes/components/class-attribute.php:2080
+#: includes/components/class-attribute.php:2072
 msgid "Check this option to sync the value with the vendor field of the same name."
 msgstr ""
 
-#: includes/components/class-attribute.php:2086
+#: includes/components/class-attribute.php:2078
 msgctxt "attribute"
 msgid "Moderated"
 msgstr ""
 
-#: includes/components/class-attribute.php:2087
+#: includes/components/class-attribute.php:2079
 msgid "Manually approve changes"
 msgstr ""
 
-#: includes/components/class-attribute.php:2088
+#: includes/components/class-attribute.php:2080
 msgid "Check this option to send the entry for review each time the attribute value is changed."
 msgstr ""
 
-#: includes/components/class-attribute.php:2095
+#: includes/components/class-attribute.php:2087
 msgctxt "attribute"
 msgid "Related"
 msgstr ""
 
-#: includes/components/class-attribute.php:2096
+#: includes/components/class-attribute.php:2088
 msgid "Include in related criteria"
 msgstr ""
 
-#: includes/components/class-attribute.php:2097
+#: includes/components/class-attribute.php:2089
 msgid "Check this option if you want this attribute to determine related listings."
 msgstr ""
 
@@ -395,7 +395,7 @@ msgstr ""
 msgid "You can add fallback values for empty tokens, separated with %1$s from the token name and placed before the ending %2$s."
 msgstr ""
 
-#: includes/components/class-form.php:556
+#: includes/components/class-form.php:562
 msgid "Captcha is invalid."
 msgstr ""
 
@@ -424,7 +424,11 @@ msgstr ""
 msgid "Edit"
 msgstr ""
 
-#: includes/components/class-router.php:484
+#: includes/components/class-mcp.php:214
+msgid "Abilities that retrieve or manage listings and other HivePress content."
+msgstr ""
+
+#: includes/components/class-router.php:493
 msgid "Too many requests, please try again later."
 msgstr ""
 
@@ -687,7 +691,7 @@ msgid "Check this option to allow users to register as vendors without adding a 
 msgstr ""
 
 #: includes/configs/settings.php:308
-#: includes/configs/strings.php:88
+#: includes/configs/strings.php:94
 msgid "Users"
 msgstr ""
 
@@ -762,11 +766,11 @@ msgid "Cache"
 msgstr ""
 
 #: includes/configs/settings.php:434
-msgid "Enable caching"
+msgid "Enable query caching"
 msgstr ""
 
 #: includes/configs/settings.php:435
-msgid "Check this option to cache query results and other HivePress data for better performance."
+msgid "Check this option to cache query results for better performance."
 msgstr ""
 
 #: includes/configs/settings.php:450
@@ -785,29 +789,37 @@ msgstr ""
 msgid "Site Key"
 msgstr ""
 
-#: includes/configs/settings.php:503
-msgid "HivePress Store"
-msgstr ""
-
 #: includes/configs/settings.php:508
-msgid "Usage Tracking"
+msgid "AI Agents"
 msgstr ""
 
 #: includes/configs/settings.php:509
+msgid "Allow access via MCP"
+msgstr ""
+
+#: includes/configs/settings.php:517
+msgid "HivePress Store"
+msgstr ""
+
+#: includes/configs/settings.php:522
+msgid "Usage Tracking"
+msgstr ""
+
+#: includes/configs/settings.php:523
 msgid "Allow usage tracking"
 msgstr ""
 
 #. translators: %s: terms URL.
-#: includes/configs/settings.php:511
+#: includes/configs/settings.php:525
 #, php-format
 msgid "Check this option to allow tracking <a href=\"%s\" target=\"_blank\">non-sensitive usage data</a> and help us make HivePress better."
 msgstr ""
 
-#: includes/configs/settings.php:517
+#: includes/configs/settings.php:531
 msgid "License Keys"
 msgstr ""
 
-#: includes/configs/settings.php:518
+#: includes/configs/settings.php:532
 msgid "Please enter the license keys for purchased themes and extensions, each key on a new line."
 msgstr ""
 
@@ -1008,240 +1020,276 @@ msgid "Delete"
 msgstr ""
 
 #: includes/configs/strings.php:71
-msgid "Performance"
+msgid "Creates a new entry."
 msgstr ""
 
 #: includes/configs/strings.php:72
-msgid "Storage"
+msgid "Deletes the entry permanently."
 msgstr ""
 
 #: includes/configs/strings.php:73
-msgid "Storage Period"
+msgid "Moves the entry to the trash."
 msgstr ""
 
 #: includes/configs/strings.php:74
-msgid "Version"
+msgid "Returns the entry details."
 msgstr ""
 
 #: includes/configs/strings.php:75
-msgid "API Key"
+msgid "Searches published entries by keywords, category and other parameters."
 msgstr ""
 
 #: includes/configs/strings.php:76
-msgid "Secret Key"
+msgid "Updates the provided fields, while other fields keep their values."
 msgstr ""
 
 #: includes/configs/strings.php:77
-msgid "Client ID"
+msgid "Performance"
 msgstr ""
 
 #: includes/configs/strings.php:78
-msgid "Client Secret"
+msgid "Storage"
 msgstr ""
 
 #: includes/configs/strings.php:79
-msgid "Redirect URL"
+msgid "Storage Period"
 msgstr ""
 
 #: includes/configs/strings.php:80
-msgid "App ID"
+msgid "Version"
 msgstr ""
 
 #: includes/configs/strings.php:81
-msgid "Authorization"
+msgid "API Key"
 msgstr ""
 
 #: includes/configs/strings.php:82
-msgid "Return to My Account"
+msgid "Secret Key"
 msgstr ""
 
 #: includes/configs/strings.php:83
-msgid "My Account"
+msgid "Client ID"
 msgstr ""
 
 #: includes/configs/strings.php:84
-msgid "Save Changes"
+msgid "Client Secret"
 msgstr ""
 
 #: includes/configs/strings.php:85
-msgid "Changes have been saved."
+msgid "Redirect URL"
 msgstr ""
 
 #: includes/configs/strings.php:86
-msgid "Something went wrong."
+msgid "App ID"
 msgstr ""
 
 #: includes/configs/strings.php:87
-msgid "User"
+msgid "Authorization"
+msgstr ""
+
+#: includes/configs/strings.php:88
+msgid "Return to My Account"
 msgstr ""
 
 #: includes/configs/strings.php:89
-msgid "All Users"
+msgid "My Account"
 msgstr ""
 
 #: includes/configs/strings.php:90
-msgid "Registered Users"
+msgid "Save Changes"
 msgstr ""
 
 #: includes/configs/strings.php:91
+msgid "Changes have been saved."
+msgstr ""
+
+#: includes/configs/strings.php:92
+msgid "Something went wrong."
+msgstr ""
+
+#: includes/configs/strings.php:93
+msgid "User"
+msgstr ""
+
+#: includes/configs/strings.php:95
+msgid "All Users"
+msgstr ""
+
+#: includes/configs/strings.php:96
+msgid "Registered Users"
+msgstr ""
+
+#: includes/configs/strings.php:97
 msgctxt "quantity"
 msgid "Columns"
 msgstr ""
 
-#: includes/configs/strings.php:92
+#: includes/configs/strings.php:98
 msgctxt "quantity"
 msgid "Number"
 msgstr ""
 
-#: includes/configs/strings.php:93
+#: includes/configs/strings.php:99
 msgid "Actions"
 msgstr ""
 
-#: includes/configs/strings.php:94
+#: includes/configs/strings.php:100
 msgid "Widgets"
 msgstr ""
 
-#: includes/configs/strings.php:95
+#: includes/configs/strings.php:101
 msgctxt "plural"
 msgid "Primary"
 msgstr ""
 
-#: includes/configs/strings.php:96
+#: includes/configs/strings.php:102
 msgctxt "plural"
 msgid "Secondary"
 msgstr ""
 
-#: includes/configs/strings.php:97
+#: includes/configs/strings.php:103
 msgctxt "plural"
 msgid "Ternary"
 msgstr ""
 
-#: includes/configs/strings.php:98
+#: includes/configs/strings.php:104
 msgctxt "plural"
 msgid "Related"
 msgstr ""
 
-#: includes/configs/strings.php:99
+#: includes/configs/strings.php:105
 msgctxt "plural"
 msgid "General"
 msgstr ""
 
-#: includes/configs/strings.php:100
+#: includes/configs/strings.php:106
 msgctxt "sort order"
 msgid "Item Count"
 msgstr ""
 
-#: includes/configs/strings.php:101
+#: includes/configs/strings.php:107
 msgctxt "sort order"
 msgid "Name"
 msgstr ""
 
-#: includes/configs/strings.php:102
+#: includes/configs/strings.php:108
 msgctxt "sort order"
 msgid "Date Added"
 msgstr ""
 
-#: includes/configs/strings.php:103
+#: includes/configs/strings.php:109
 msgctxt "sort order"
 msgid "Date Registered"
 msgstr ""
 
-#: includes/configs/strings.php:104
+#: includes/configs/strings.php:110
 msgctxt "sort order"
 msgid "Title"
 msgstr ""
 
-#: includes/configs/strings.php:105
+#: includes/configs/strings.php:111
 msgctxt "sort order"
 msgid "Random"
 msgstr ""
 
-#: includes/configs/strings.php:106
+#: includes/configs/strings.php:112
 msgctxt "sort"
 msgid "Order"
 msgstr ""
 
-#: includes/configs/strings.php:107
+#: includes/configs/strings.php:113
 msgctxt "imperative"
 msgid "Add Details"
 msgstr ""
 
 #. translators: %s: date.
-#: includes/configs/strings.php:109
+#: includes/configs/strings.php:115
 #, php-format
 msgid "Added on %s"
 msgstr ""
 
 #. translators: %s: WooCommerce.
-#: includes/configs/strings.php:111
+#: includes/configs/strings.php:117
 #, php-format
 msgid "%s Product"
 msgstr ""
 
 #. translators: %s: token list.
-#: includes/configs/strings.php:113
+#: includes/configs/strings.php:119
 #, php-format
 msgid "The following tokens are available: %s."
 msgstr ""
 
 #. translators: %s: extension name.
-#: includes/configs/strings.php:115
+#: includes/configs/strings.php:121
 #, php-format
 msgid "%s extension is incompatible with the current HivePress version, please update HivePress or deactivate it."
 msgstr ""
 
+#. translators: 1: plugin name, 2: feature name.
+#: includes/configs/strings.php:123
+#, php-format
+msgid "The %1$s plugin must be installed and activated for %2$s to work."
+msgstr ""
+
 #. translators: %s: terms URL.
-#: includes/configs/strings.php:117
+#: includes/configs/strings.php:125
 #, php-format
 msgid "I agree to the <a href=\"%s\" target=\"_blank\">terms and conditions</a>"
 msgstr ""
 
 #. translators: %s: field label.
-#: includes/configs/strings.php:119
+#: includes/configs/strings.php:127
+#, php-format
+msgid "\"%s\" field is required."
+msgstr ""
+
+#. translators: %s: field label.
+#: includes/configs/strings.php:129
 #, php-format
 msgid "\"%s\" field contains an invalid value."
 msgstr ""
 
 #. translators: %s: field label.
-#: includes/configs/strings.php:121
+#: includes/configs/strings.php:131
 #, php-format
 msgid "\"%s\" field contains too many values."
 msgstr ""
 
 #. translators: 1: field label, 2: length.
-#: includes/configs/strings.php:123
+#: includes/configs/strings.php:133
 #, php-format
 msgid "\"%1$s\" can't be longer than %2$s characters."
 msgstr ""
 
 #. translators: 1: field label, 2: length.
-#: includes/configs/strings.php:125
+#: includes/configs/strings.php:135
 #, php-format
 msgid "\"%1$s\" should be at least %2$s characters long."
 msgstr ""
 
-#: includes/configs/strings.php:128
+#: includes/configs/strings.php:138
 msgid "Listing"
 msgstr ""
 
-#: includes/configs/strings.php:129
+#: includes/configs/strings.php:139
 msgid "Listings"
 msgstr ""
 
-#: includes/configs/strings.php:130
+#: includes/configs/strings.php:140
 msgid "All Listings"
 msgstr ""
 
-#: includes/configs/strings.php:131
+#: includes/configs/strings.php:141
 msgid "Related Listings"
 msgstr ""
 
-#: includes/configs/strings.php:132
+#: includes/configs/strings.php:142
 msgid "Related Listing Criteria"
 msgstr ""
 
 #. translators: %s: Listings number.
-#: includes/configs/strings.php:134
+#: includes/configs/strings.php:144
 #, php-format
 msgid "%s Listing"
 msgid_plural "%s Listings"
@@ -1249,388 +1297,408 @@ msgstr[0] ""
 msgstr[1] ""
 
 #. translators: %s: Vendor name.
-#: includes/configs/strings.php:136
+#: includes/configs/strings.php:146
 #, php-format
 msgid "Listings by %s"
 msgstr ""
 
-#: includes/configs/strings.php:137
+#: includes/configs/strings.php:147
 msgid "Featuring of Listings"
 msgstr ""
 
-#: includes/configs/strings.php:138
+#: includes/configs/strings.php:148
 msgid "Featured Listings"
 msgstr ""
 
-#: includes/configs/strings.php:139
+#: includes/configs/strings.php:149
 msgid "View Listings"
 msgstr ""
 
-#: includes/configs/strings.php:140
+#: includes/configs/strings.php:150
 msgid "Search Listings"
 msgstr ""
 
-#: includes/configs/strings.php:141
+#: includes/configs/strings.php:151
 msgid "No listings found."
 msgstr ""
 
-#: includes/configs/strings.php:142
+#: includes/configs/strings.php:152
 msgid "Listing Attributes"
 msgstr ""
 
-#: includes/configs/strings.php:143
+#: includes/configs/strings.php:153
 msgid "Listing Category"
 msgstr ""
 
-#: includes/configs/strings.php:144
+#: includes/configs/strings.php:154
 msgid "Listing Categories"
 msgstr ""
 
-#: includes/configs/strings.php:145
+#: includes/configs/strings.php:155
 msgid "Listing Search Form"
 msgstr ""
 
-#: includes/configs/strings.php:146
+#: includes/configs/strings.php:156
 msgid "Listing Expiration"
 msgstr ""
 
-#: includes/configs/strings.php:147
+#: includes/configs/strings.php:157
 msgid "Submit Listing"
 msgstr ""
 
-#: includes/configs/strings.php:148
+#: includes/configs/strings.php:158
 msgid "Renew Listing"
 msgstr ""
 
-#: includes/configs/strings.php:149
+#: includes/configs/strings.php:159
 msgid "Add Listing"
 msgstr ""
 
-#: includes/configs/strings.php:150
+#: includes/configs/strings.php:160
 msgid "View Listing"
 msgstr ""
 
-#: includes/configs/strings.php:151
+#: includes/configs/strings.php:161
 msgid "Edit Listing"
 msgstr ""
 
-#: includes/configs/strings.php:152
+#: includes/configs/strings.php:162
 msgid "Delete Listing"
 msgstr ""
 
-#: includes/configs/strings.php:153
+#: includes/configs/strings.php:163
 msgid "Report Listing"
 msgstr ""
 
-#: includes/configs/strings.php:154
+#: includes/configs/strings.php:164
 msgid "Listing Submitted"
 msgstr ""
 
-#: includes/configs/strings.php:155
+#: includes/configs/strings.php:165
 msgid "Listing Approved"
 msgstr ""
 
-#: includes/configs/strings.php:156
+#: includes/configs/strings.php:166
 msgid "Listing Rejected"
 msgstr ""
 
-#: includes/configs/strings.php:157
+#: includes/configs/strings.php:167
 msgid "Listing Expired"
 msgstr ""
 
-#: includes/configs/strings.php:158
+#: includes/configs/strings.php:168
 msgid "Listing Renewed"
 msgstr ""
 
-#: includes/configs/strings.php:159
+#: includes/configs/strings.php:169
 msgid "Listing Updated"
 msgstr ""
 
-#: includes/configs/strings.php:160
+#: includes/configs/strings.php:170
 msgid "Listing Reported"
 msgstr ""
 
 #. translators: %s: Listing title.
-#: includes/configs/strings.php:162
+#: includes/configs/strings.php:172
 #, php-format
 msgid "Thank you! Your listing \"%s\" has been submitted and will be reviewed as soon as possible."
 msgstr ""
 
 #. translators: %s: Listing title.
-#: includes/configs/strings.php:164
+#: includes/configs/strings.php:174
 #, php-format
 msgid "Thank you! Your listing \"%s\" has been renewed and will appear at the top of the page."
 msgstr ""
 
-#: includes/configs/strings.php:165
+#: includes/configs/strings.php:175
 msgid "Listing has been reported."
 msgstr ""
 
-#: includes/configs/strings.php:166
+#: includes/configs/strings.php:176
 msgid "Listings Page"
 msgstr ""
 
-#: includes/configs/strings.php:167
+#: includes/configs/strings.php:177
 msgid "Listings Page Display"
 msgstr ""
 
-#: includes/configs/strings.php:168
+#: includes/configs/strings.php:178
 msgid "Regular Listings per Page"
 msgstr ""
 
-#: includes/configs/strings.php:169
+#: includes/configs/strings.php:179
 msgid "Featured Listings per Page"
 msgstr ""
 
-#: includes/configs/strings.php:170
+#: includes/configs/strings.php:180
 msgid "Related Listings per Page"
 msgstr ""
 
-#: includes/configs/strings.php:171
+#: includes/configs/strings.php:181
 msgid "Mark this listing as verified"
 msgstr ""
 
-#: includes/configs/strings.php:172
+#: includes/configs/strings.php:182
 msgid "Make this listing featured"
 msgstr ""
 
-#: includes/configs/strings.php:173
+#: includes/configs/strings.php:183
 msgid "Make listings featured"
 msgstr ""
 
-#: includes/configs/strings.php:174
+#: includes/configs/strings.php:184
 msgid "Display only featured listings"
 msgstr ""
 
-#: includes/configs/strings.php:175
+#: includes/configs/strings.php:185
 msgid "Display only verified listings"
 msgstr ""
 
-#: includes/configs/strings.php:176
+#: includes/configs/strings.php:186
 msgid "Are you sure you want to permanently delete this listing?"
 msgstr ""
 
-#: includes/configs/strings.php:177
+#: includes/configs/strings.php:187
 msgid "Manually approve new listings"
 msgstr ""
 
-#: includes/configs/strings.php:178
+#: includes/configs/strings.php:188
 msgid "Allow submitting new listings"
 msgstr ""
 
-#: includes/configs/strings.php:179
+#: includes/configs/strings.php:189
 msgid "Allow reporting listings"
 msgstr ""
 
-#: includes/configs/strings.php:180
+#: includes/configs/strings.php:190
 msgid "Set the number of days after which a listing expires."
 msgstr ""
 
-#: includes/configs/strings.php:181
+#: includes/configs/strings.php:191
 msgid "Set the number of days after which an expired listing is deleted."
 msgstr ""
 
-#: includes/configs/strings.php:182
+#: includes/configs/strings.php:192
 msgid "Set a date on which the listing will expire."
 msgstr ""
 
-#: includes/configs/strings.php:183
+#: includes/configs/strings.php:193
 msgid "Set a date on which the listing will lose featured status."
 msgstr ""
 
-#: includes/configs/strings.php:184
+#: includes/configs/strings.php:194
 msgid "Choose a page that displays all listings."
 msgstr ""
 
-#: includes/configs/strings.php:185
+#: includes/configs/strings.php:195
 msgid "Choose a page with terms that user has to accept before submitting a new listing."
 msgstr ""
 
-#: includes/configs/strings.php:186
+#: includes/configs/strings.php:196
 msgid "Please provide details that will help us verify that this listing violates the terms of service."
 msgstr ""
 
-#: includes/configs/strings.php:187
+#: includes/configs/strings.php:197
 msgid "Set the title display format to generate titles based on attributes."
 msgstr ""
 
-#: includes/configs/strings.php:190
+#: includes/configs/strings.php:200
 msgid "Vendor"
 msgstr ""
 
-#: includes/configs/strings.php:191
+#: includes/configs/strings.php:201
 msgid "View Vendor"
 msgstr ""
 
-#: includes/configs/strings.php:192
+#: includes/configs/strings.php:202
 msgid "Add Vendor"
 msgstr ""
 
-#: includes/configs/strings.php:193
+#: includes/configs/strings.php:203
 msgid "Edit Vendor"
 msgstr ""
 
-#: includes/configs/strings.php:194
+#: includes/configs/strings.php:204
 msgid "Vendors"
 msgstr ""
 
-#: includes/configs/strings.php:195
+#: includes/configs/strings.php:205
 msgid "Search Vendors"
 msgstr ""
 
-#: includes/configs/strings.php:196
+#: includes/configs/strings.php:206
 msgid "No vendors found."
 msgstr ""
 
-#: includes/configs/strings.php:197
+#: includes/configs/strings.php:207
 msgid "Vendor Attributes"
 msgstr ""
 
-#: includes/configs/strings.php:198
+#: includes/configs/strings.php:208
 msgid "Vendor Search Form"
 msgstr ""
 
-#: includes/configs/strings.php:199
+#: includes/configs/strings.php:209
 msgid "Vendor Registered"
 msgstr ""
 
-#: includes/configs/strings.php:200
+#: includes/configs/strings.php:210
 msgid "Vendors Page"
 msgstr ""
 
-#: includes/configs/strings.php:201
+#: includes/configs/strings.php:211
 msgid "Vendors per Page"
 msgstr ""
 
-#: includes/configs/strings.php:202
+#: includes/configs/strings.php:212
 msgid "Choose a page that displays all vendors."
 msgstr ""
 
-#: includes/configs/strings.php:203
+#: includes/configs/strings.php:213
 msgid "Display vendors on the front-end"
 msgstr ""
 
-#: includes/configs/strings.php:204
+#: includes/configs/strings.php:214
 msgid "Display only verified vendors"
 msgstr ""
 
-#: includes/configs/strings.php:205
+#: includes/configs/strings.php:215
 msgid "Mark this vendor as verified"
 msgstr ""
 
-#: includes/configs/strings.php:208
+#: includes/configs/strings.php:218
 msgid "Category"
 msgstr ""
 
-#: includes/configs/strings.php:209
+#: includes/configs/strings.php:219
 msgid "Categories"
 msgstr ""
 
-#: includes/configs/strings.php:210
+#: includes/configs/strings.php:220
 msgid "All Categories"
 msgstr ""
 
-#: includes/configs/strings.php:211
+#: includes/configs/strings.php:221
 msgid "Parent Category"
 msgstr ""
 
-#: includes/configs/strings.php:212
+#: includes/configs/strings.php:222
 msgid "Add Category"
 msgstr ""
 
-#: includes/configs/strings.php:213
+#: includes/configs/strings.php:223
 msgid "Edit Category"
 msgstr ""
 
-#: includes/configs/strings.php:214
+#: includes/configs/strings.php:224
 msgid "Update Category"
 msgstr ""
 
-#: includes/configs/strings.php:215
+#: includes/configs/strings.php:225
 msgid "View Category"
 msgstr ""
 
-#: includes/configs/strings.php:216
+#: includes/configs/strings.php:226
 msgid "Search Categories"
 msgstr ""
 
-#: includes/configs/strings.php:217
+#: includes/configs/strings.php:227
 msgid "No categories found."
 msgstr ""
 
-#: includes/configs/strings.php:218
+#: includes/configs/strings.php:228
 msgctxt "imperative"
 msgid "Select Category"
 msgstr ""
 
-#: includes/configs/strings.php:222
+#: includes/configs/strings.php:232
 msgid "Attribute"
 msgstr ""
 
-#: includes/configs/strings.php:223
+#: includes/configs/strings.php:233
 msgctxt "attribute"
 msgid "Add New"
 msgstr ""
 
-#: includes/configs/strings.php:224
+#: includes/configs/strings.php:234
 msgid "Add Attribute"
 msgstr ""
 
-#: includes/configs/strings.php:225
+#: includes/configs/strings.php:235
 msgid "Edit Attribute"
 msgstr ""
 
-#: includes/configs/strings.php:226
+#: includes/configs/strings.php:236
 msgid "Search Attributes"
 msgstr ""
 
-#: includes/configs/strings.php:227
+#: includes/configs/strings.php:237
 msgid "No attributes found."
 msgstr ""
 
-#: includes/configs/strings.php:230
+#: includes/configs/strings.php:240
 #: includes/fields/class-attachment-upload.php:71
 msgid "Attachment"
 msgstr ""
 
-#: includes/configs/strings.php:231
+#: includes/configs/strings.php:241
 msgid "Attachments"
 msgstr ""
 
-#: includes/configs/strings.php:232
+#: includes/configs/strings.php:242
+msgid "View Attachment"
+msgstr ""
+
+#: includes/configs/strings.php:243
+msgid "Upload Attachment"
+msgstr ""
+
+#: includes/configs/strings.php:244
+msgid "Update Attachment"
+msgstr ""
+
+#: includes/configs/strings.php:245
+msgid "Delete Attachment"
+msgstr ""
+
+#: includes/configs/strings.php:246
 msgid "Allow file attachments"
 msgstr ""
 
-#: includes/configs/strings.php:233
+#: includes/configs/strings.php:247
 msgid "Allow attaching images"
 msgstr ""
 
-#: includes/configs/strings.php:234
+#: includes/configs/strings.php:248
 msgid "Allowed File Types"
 msgstr ""
 
+#: includes/controllers/class-attachment.php:121
+msgid "Uploads a file from the URL and attaches it to the entry field."
+msgstr ""
+
 #. translators: %s: files number.
-#: includes/controllers/class-attachment.php:167
+#: includes/controllers/class-attachment.php:346
 #: includes/fields/class-attachment-upload.php:387
 #, php-format
 msgid "Only up to %s files can be uploaded."
 msgstr ""
 
 #. translators: %s: file extensions.
-#: includes/controllers/class-attachment.php:179
-#: includes/fields/class-file.php:83
+#: includes/controllers/class-attachment.php:394
+#: includes/fields/class-file.php:81
 #, php-format
 msgid "Only %s files are allowed."
 msgstr ""
 
 #. translators: %s: file size.
-#: includes/controllers/class-attachment.php:186
+#: includes/controllers/class-attachment.php:398
 #: includes/fields/class-attachment-upload.php:385
 #, php-format
 msgid "The file size must not exceed %s."
 msgstr ""
 
-#: includes/controllers/class-listing.php:231
+#: includes/controllers/class-listing.php:375
 #: includes/controllers/class-vendor.php:71
 msgctxt "imperative"
 msgid "Complete Profile"
@@ -1896,18 +1964,18 @@ msgid "Allow setting time"
 msgstr ""
 
 #. translators: 1: field label, 2: date.
-#: includes/fields/class-date.php:340
+#: includes/fields/class-date.php:364
 #, php-format
 msgid "\"%1$s\" can't be earlier than %2$s."
 msgstr ""
 
 #. translators: 1: field label, 2: date.
-#: includes/fields/class-date.php:349
+#: includes/fields/class-date.php:373
 #, php-format
 msgid "\"%1$s\" can't be later than %2$s."
 msgstr ""
 
-#: includes/fields/class-date.php:395
+#: includes/fields/class-date.php:419
 #: includes/fields/class-time.php:124
 msgid "Clear"
 msgstr ""
@@ -1929,13 +1997,6 @@ msgstr ""
 #: includes/fields/class-field.php:230
 msgctxt "field"
 msgid "optional"
-msgstr ""
-
-#. translators: %s: field label.
-#: includes/fields/class-field.php:528
-#: includes/fields/class-file.php:79
-#, php-format
-msgid "\"%s\" field is required."
 msgstr ""
 
 #: includes/fields/class-google-oauth-button.php:36
@@ -2014,13 +2075,13 @@ msgid "Maximum Value"
 msgstr ""
 
 #. translators: 1: field label, 2: number.
-#: includes/fields/class-number.php:197
+#: includes/fields/class-number.php:215
 #, php-format
 msgid "\"%1$s\" can't be lower than %2$s."
 msgstr ""
 
 #. translators: 1: field label, 2: number.
-#: includes/fields/class-number.php:202
+#: includes/fields/class-number.php:220
 #, php-format
 msgid "\"%1$s\" can't be greater than %2$s."
 msgstr ""
@@ -2239,15 +2300,15 @@ msgstr ""
 msgid "Profile Image"
 msgstr ""
 
-#: includes/templates/class-page-narrow.php:61
-#: includes/templates/class-page-sidebar-left.php:72
-#: includes/templates/class-page-wide.php:52
+#: includes/templates/class-page-narrow.php:62
+#: includes/templates/class-page-sidebar-left.php:73
+#: includes/templates/class-page-wide.php:53
 msgid "Page Title"
 msgstr ""
 
-#: includes/templates/class-page-narrow.php:68
-#: includes/templates/class-page-sidebar-left.php:79
-#: includes/templates/class-page-wide.php:59
+#: includes/templates/class-page-narrow.php:69
+#: includes/templates/class-page-sidebar-left.php:80
+#: includes/templates/class-page-wide.php:60
 msgid "Page Description"
 msgstr ""
 
