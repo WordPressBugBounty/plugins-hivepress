@@ -76,7 +76,7 @@ final class Listing extends Controller {
 
 						'mcp'    => [
 							'label'        => hivepress()->translator->get_string( 'search_listings' ),
-							'description'  => hivepress()->translator->get_string( 'searches_published_entries' ),
+							'description'  => 'Searches listings and returns their fields, with the `total` and `total_pages` numbers. Listings are the main site entries, and each listing belongs to a category that may add its own fields. Only the fields shared by all categories can be used for searching, and searching in a category includes its subcategories.',
 							'input_form'   => [ 'listing_search', 'listing_filter', 'listing_sort' ],
 
 							'input_schema' => [
@@ -87,8 +87,9 @@ final class Listing extends Controller {
 									],
 
 									'_status' => [
-										'type' => 'string',
-										'enum' => [ 'draft', 'pending', 'publish' ],
+										'type'    => 'string',
+										'enum'    => [ 'draft', 'pending', 'publish' ],
+										'default' => 'publish',
 									],
 								],
 							],
@@ -135,14 +136,15 @@ final class Listing extends Controller {
 
 						'mcp'      => [
 							'label'        => hivepress()->translator->get_string( 'add_listing' ),
-							'description'  => hivepress()->translator->get_string( 'creates_new_entry' ),
+							'description'  => 'Adds a listing owned by the current user. Category-specific fields aren\'t listed, but they can be set by their names as returned for listings in the same category. Files, such as images, can be uploaded with the attachment upload ability after the listing is added.',
 							'input_form'   => 'listing_submit',
 
 							'input_schema' => [
 								'properties' => [
 									'status' => [
-										'type' => 'string',
-										'enum' => [ 'draft', 'pending', 'publish' ],
+										'type'    => 'string',
+										'enum'    => [ 'draft', 'pending', 'publish' ],
+										'default' => 'publish',
 									],
 								],
 							],
@@ -187,7 +189,7 @@ final class Listing extends Controller {
 
 						'mcp'    => [
 							'label'       => hivepress()->translator->get_string( 'view_listing' ),
-							'description' => hivepress()->translator->get_string( 'returns_entry_details' ),
+							'description' => 'Gets a listing with all its fields in any status, except for listings in the trash. Related entries, such as images, and selected options are returned as IDs.',
 						],
 					],
 
@@ -199,8 +201,28 @@ final class Listing extends Controller {
 					 *     tags={"Listings"},
 					 *     @OA\Parameter(ref="#/components/parameters/listing_id"),
 					 *     @OA\RequestBody(@OA\JsonContent(ref="#/components/schemas/Listing")),
-					 *     @OA\Response(response="200", description="Listing updated."),
-					 *     @OA\Response(response="202", description="Listing updated and set to pending.")
+					 *     @OA\Response(
+					 *       response="200",
+					 *       description="Listing updated.",
+					 *       @OA\JsonContent(
+					 *         @OA\Property(
+					 *           property="data",
+					 *           type="object",
+					 *           @OA\Property(property="id", type="integer", description="Listing ID.")
+					 *         )
+					 *       )
+					 *     ),
+					 *     @OA\Response(
+					 *       response="202",
+					 *       description="Listing updated and set to pending.",
+					 *       @OA\JsonContent(
+					 *         @OA\Property(
+					 *           property="data",
+					 *           type="object",
+					 *           @OA\Property(property="id", type="integer", description="Listing ID.")
+					 *         )
+					 *       )
+					 *     )
 					 * )
 					 */
 					'listing_update_action'        => [
@@ -219,8 +241,28 @@ final class Listing extends Controller {
 					 *     tags={"Listings"},
 					 *     @OA\Parameter(ref="#/components/parameters/listing_id"),
 					 *     @OA\RequestBody(@OA\JsonContent(ref="#/components/schemas/Listing")),
-					 *     @OA\Response(response="200", description="Listing updated."),
-					 *     @OA\Response(response="202", description="Listing updated and set to pending.")
+					 *     @OA\Response(
+					 *       response="200",
+					 *       description="Listing updated.",
+					 *       @OA\JsonContent(
+					 *         @OA\Property(
+					 *           property="data",
+					 *           type="object",
+					 *           @OA\Property(property="id", type="integer", description="Listing ID.")
+					 *         )
+					 *       )
+					 *     ),
+					 *     @OA\Response(
+					 *       response="202",
+					 *       description="Listing updated and set to pending.",
+					 *       @OA\JsonContent(
+					 *         @OA\Property(
+					 *           property="data",
+					 *           type="object",
+					 *           @OA\Property(property="id", type="integer", description="Listing ID.")
+					 *         )
+					 *       )
+					 *     )
 					 * )
 					 */
 					'listing_patch_action'         => [
@@ -232,7 +274,7 @@ final class Listing extends Controller {
 
 						'mcp'      => [
 							'label'        => hivepress()->translator->get_string( 'edit_listing' ),
-							'description'  => hivepress()->translator->get_string( 'updates_provided_fields' ),
+							'description'  => 'Updates only the provided listing fields. Setting `status` to `publish` approves a pending listing, which emails the owner if moderation is enabled. The category can\'t be changed, and category-specific fields aren\'t listed, but they can be set by their names as returned for the listing. Files, such as images, are managed with the attachment abilities.',
 							'input_form'   => 'listing_update',
 
 							'input_schema' => [
@@ -250,10 +292,20 @@ final class Listing extends Controller {
 					 * @OA\Post(
 					 *     path="/listings/{listing_id}/hide",
 					 *     summary="Hide a listing",
-					 *     description="Each new request hides or unhides a listing.",
+					 *     description="Toggles the listing status between `publish` and `draft`, so it's hidden from or shown on the site again. Available only to the listing owner, for draft or published listings. Expired listings can't be published again this way.",
 					 *     tags={"Listings"},
 					 *     @OA\Parameter(ref="#/components/parameters/listing_id"),
-					 *     @OA\Response(response="200", description="")
+					 *     @OA\Response(
+					 *       response="200",
+					 *       description="Listing status changed.",
+					 *       @OA\JsonContent(
+					 *         @OA\Property(
+					 *           property="data",
+					 *           type="object",
+					 *           @OA\Property(property="id", type="integer", description="Listing ID.")
+					 *         )
+					 *       )
+					 *     )
 					 * )
 					 */
 					'listing_hide_action'          => [
@@ -269,15 +321,26 @@ final class Listing extends Controller {
 					 * @OA\Post(
 					 *     path="/listings/{listing_id}/report",
 					 *     summary="Report a listing",
-					 *     description="Sends an email to the site administrator.",
+					 *     description="Reports a published listing to the site administrator by email. Available to logged-in users, if listing reporting is enabled in the settings.",
 					 *     tags={"Listings"},
 					 *     @OA\Parameter(ref="#/components/parameters/listing_id"),
 					 *     @OA\RequestBody(
 					 *       @OA\JsonContent(
+					 *         required={"details"},
 					 *         @OA\Property(property="details", type="string", description="Report details.")
 					 *       ),
 					 *     ),
-					 *     @OA\Response(response="200", description="")
+					 *     @OA\Response(
+					 *       response="200",
+					 *       description="Listing reported.",
+					 *       @OA\JsonContent(
+					 *         @OA\Property(
+					 *           property="data",
+					 *           type="object",
+					 *           @OA\Property(property="id", type="integer", description="Listing ID.")
+					 *         )
+					 *       )
+					 *     )
 					 * )
 					 */
 					'listing_report_action'        => [
@@ -308,7 +371,7 @@ final class Listing extends Controller {
 
 						'mcp'      => [
 							'label'       => hivepress()->translator->get_string( 'delete_listing' ),
-							'description' => hivepress()->translator->get_string( 'moves_entry_to_trash' ),
+							'description' => 'Moves a listing to the trash, from where it can be restored only in the WordPress dashboard. Deleting a pending listing rejects it, which emails the owner if moderation is enabled.',
 						],
 					],
 
@@ -783,7 +846,11 @@ final class Listing extends Controller {
 			return hp\rest_error( 404 );
 		}
 
-		if ( get_current_user_id() !== $listing->get_user__id() || ! in_array( $listing->get_status(), [ 'draft', 'publish' ], true ) ) {
+		if ( get_current_user_id() !== $listing->get_user__id() ) {
+			return hp\rest_error( 403 );
+		}
+
+		if ( ! in_array( $listing->get_status(), [ 'draft', 'publish' ], true ) ) {
 			return hp\rest_error( 400 );
 		}
 

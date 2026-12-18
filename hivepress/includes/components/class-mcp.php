@@ -35,6 +35,9 @@ final class MCP extends Component {
 		// Register abilities.
 		add_action( 'wp_abilities_api_init', [ $this, 'register_abilities' ] );
 
+		// Add server instructions.
+		add_filter( 'mcp_adapter_default_server_config', [ $this, 'add_server_instructions' ] );
+
 		if ( is_admin() ) {
 
 			// Add admin notices.
@@ -268,6 +271,22 @@ final class MCP extends Component {
 	}
 
 	/**
+	 * Adds server instructions.
+	 *
+	 * @param array $config Server configuration.
+	 * @return array
+	 */
+	public function add_server_instructions( $config ) {
+		if ( ! is_array( $config ) ) {
+			return $config;
+		}
+
+		$config['server_description'] = trim( hp\get_array_value( $config, 'server_description', '' ) . "\n\n" . 'HivePress is a directory and marketplace plugin that turns this WordPress site into a listing website, such as a business directory, classifieds website, job board, real estate website or service marketplace, where vendors add and manage listings, while users search and view them. Its abilities manage the site\'s HivePress content and settings, and HivePress extensions may add abilities for other features, such as reviews, messages or bookings. Documentation: https://docs.hivepress.io/' );
+
+		return $config;
+	}
+
+	/**
 	 * Adds admin notices.
 	 *
 	 * @param array $notices Admin notices.
@@ -276,8 +295,9 @@ final class MCP extends Component {
 	public function add_admin_notices( $notices ) {
 		if ( ! hp\is_plugin_active( 'WP\MCP\Core\McpAdapter' ) ) {
 			$notices['mcp_adapter_required'] = [
-				'type' => 'error',
-				'text' => sprintf( hivepress()->translator->get_string( 'plugin_required_for_feature' ), '<a href="https://wordpress.org/plugins/mcp-adapter/" target="_blank">MCP Adapter</a>', hivepress()->get_name() . ' MCP' ),
+				'type'        => 'error',
+				'text'        => sprintf( hivepress()->translator->get_string( 'plugin_required_for_feature' ), '<a href="https://wordpress.org/plugins/mcp-adapter/" target="_blank">MCP Adapter</a>', hivepress()->get_name() . ' MCP' ),
+				'dismissible' => true,
 			];
 		}
 

@@ -360,6 +360,7 @@ var hivepress = {
 		// Select
 		container.find(hivepress.getSelector('select')).each(function () {
 			var field = $(this),
+				rangeIDs = [],
 				settings = {
 					width: '100%',
 					dropdownAutoWidth: false,
@@ -438,7 +439,7 @@ var hivepress = {
 								'context': 'list',
 							};
 						},
-						processResults: function (response) {
+						processResults: function (response, params) {
 							var results = [],
 								more = false;
 
@@ -459,6 +460,24 @@ var hivepress = {
 
 							if (!Array.isArray(results)) {
 								results = [];
+							}
+
+							$.each(results, function (index, result) {
+								if (result.id != null) {
+									result.id = String(result.id);
+								}
+							});
+
+							if (field.data('mode') === 'range') {
+								if (!params.term) {
+									rangeIDs = (params.page > 1 ? rangeIDs : []).concat($.map(results, function (result) {
+										return result.id;
+									}));
+								}
+
+								results = $.grep(results, function (result) {
+									return !result.disabled;
+								});
 							}
 
 							return {
@@ -528,6 +547,53 @@ var hivepress = {
 				} else {
 					field.find('option[data-level]').remove();
 				}
+			}
+
+			if (field.data('mode') === 'range' && field.prop('multiple')) {
+				var templateResult = settings['templateResult'];
+
+				$.extend(settings, {
+					templateResult: function (state) {
+						if (state.disabled && !state.loading) {
+							return null;
+						}
+
+						return templateResult(state);
+					},
+				});
+
+				field.on('select2:selecting select2:unselecting', function (e) {
+					var optionIDs = rangeIDs;
+
+					if (!field.data('source')) {
+						optionIDs = field.find('option').map(function () {
+							return this.value;
+						}).get();
+					}
+
+					var values = field.val() || [],
+						currentIndex = optionIDs.indexOf(String(e.params.args.data.id)),
+						indexes = $.map(values, function (value) {
+							var index = optionIDs.indexOf(value);
+
+							return index >= 0 ? index : null;
+						}).sort(function (a, b) {
+							return a - b;
+						}),
+						firstIndex = indexes[0],
+						lastIndex = indexes[indexes.length - 1],
+						isRange = indexes.length === values.length && lastIndex - firstIndex === indexes.length - 1;
+
+					if (e.type === 'select2:selecting') {
+						if (values.length && !(isRange && currentIndex >= 0 && (currentIndex === firstIndex - 1 || currentIndex === lastIndex + 1))) {
+							field.val(null);
+						}
+					} else if (isRange && currentIndex > firstIndex && currentIndex < lastIndex) {
+						field.val($.map(indexes, function (index) {
+							return index <= currentIndex ? optionIDs[index] : null;
+						}));
+					}
+				});
 			}
 
 			field.on('select2:select', function () {
@@ -1457,7 +1523,9 @@ var hivepress = {
 							}
 
 							if (response == null || (xhr.status < 400 && response.hasOwnProperty('data'))) {
-								if (form.data('message') && ![202, 307].includes(xhr.status)) {
+								if (response && response.data && response.data.message) {
+									messageContainer.addClass(messageClass + '--success').html($('<div />').text(response.data.message)).show();
+								} else if (form.data('message') && ![202, 307].includes(xhr.status)) {
 									messageContainer.addClass(messageClass + '--success').html('<div>' + form.data('message') + '</div>').show();
 								}
 
@@ -1559,10 +1627,27 @@ var hivepress = {
 		// Field
 		container.find(hivepress.getSelector('field')).each(function () {
 			var field = $(this),
-				parentName = field.data('parent');
+				parents = field.data('parent'),
+				parentFields = [];
 
-			if (parentName) {
-				var parentField = field.closest('form').find(':input[name="' + parentName + '"],:input[name="' + parentName + '[]"]');
+			if (parents) {
+				if (typeof parents !== 'object') {
+					var parentName = parents;
+
+					parents = {};
+					parents[parentName] = null;
+				}
+
+				$.each(parents, function (name, values) {
+					var parentField = field.closest('form').find(':input[name="' + name + '"],:input[name="' + name + '[]"]');
+
+					if (parentField.length) {
+						parentFields.push({
+							field: parentField,
+							values: values,
+						});
+					}
+				});
 
 				if (field.parent().is('td')) {
 					field = field.closest('tr');
@@ -1570,17 +1655,46 @@ var hivepress = {
 					field = field.closest('div');
 				}
 
-				if (parentField.length) {
-					if ($.isEmptyObject(parentField.val()) || (parentField.is(':checkbox, :radio') && !parentField.prop('checked'))) {
+				if (parentFields.length) {
+					var isVisible = function () {
+						return parentFields.every(function (parent) {
+							var values = parent.field.is(':checkbox, :radio') ? parent.field.filter(':checked').map(function () {
+								return $(this).val();
+							}).get() : $.makeArray(parent.field.val());
+
+							if (parent.field.parentsUntil('form').filter(function () {
+								return this.style.display === 'none';
+							}).length) {
+								return false;
+							}
+
+							if (parent.values === null) {
+								return values.some(function (value) {
+									return !$.isEmptyObject(value);
+								});
+							}
+
+							return (values.length ? values : ['']).some(function (value) {
+								return $.inArray(String(value), parent.values) !== -1;
+							});
+						});
+					};
+
+					var visible = isVisible();
+
+					if (!visible) {
 						field.hide();
 					}
 
-					parentField.on('input change', function () {
-						if ($.isEmptyObject($(this).val()) || ($(this).is(':checkbox, :radio') && !$(this).prop('checked'))) {
-							field.hide();
-						} else {
-							field.show();
-						}
+					$.each(parentFields, function (index, parent) {
+						parent.field.on('input change hivepress:toggle', function () {
+							if (isVisible() !== visible) {
+								visible = !visible;
+
+								field.toggle(visible);
+								field.find(':input').trigger('hivepress:toggle');
+							}
+						});
 					});
 				}
 			}
