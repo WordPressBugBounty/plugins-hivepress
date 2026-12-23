@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-18T20:23:49+00:00\n"
-"Project-Id-Version: HivePress 1.8.7\n"
+"POT-Creation-Date: 2026-12-22T20:52:16+00:00\n"
+"Project-Id-Version: HivePress 1.8.8\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/hivepress\n"
 "X-Domain: hivepress\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -56,86 +56,80 @@ msgstr ""
 msgid "User Registration Form"
 msgstr ""
 
-#: includes/components/class-admin.php:162
+#: includes/components/class-admin.php:161
 #: templates/admin/themes.php:6
 msgid "Themes"
 msgstr ""
 
-#: includes/components/class-admin.php:163
+#: includes/components/class-admin.php:162
 #: templates/admin/extensions.php:6
 msgid "Extensions"
 msgstr ""
 
-#: includes/components/class-admin.php:1046
+#: includes/components/class-admin.php:923
 msgctxt "plural"
 msgid "All"
 msgstr ""
 
-#: includes/components/class-admin.php:1051
+#: includes/components/class-admin.php:928
 msgctxt "plural"
 msgid "Installed"
 msgstr ""
 
-#: includes/components/class-admin.php:1818
+#: includes/components/class-admin.php:1695
 #: includes/configs/strings.php:16
 #: templates/admin/settings.php:6
 msgid "Settings"
 msgstr ""
 
-#. translators: 1: settings URL, 2: unlicensed products.
-#: includes/components/class-admin.php:1917
-#, php-format
-msgid "Please <a href=\"%1$s\">add the license keys</a> for the installed premium HivePress themes and extensions to keep receiving security and feature updates: %2$s."
-msgstr ""
-
 #. translators: %s: themes URL.
-#: includes/components/class-admin.php:1932
+#: includes/components/class-admin.php:1786
 #, php-format
 msgid "The current theme doesn't declare HivePress support, if you notice any styling issues please consider using one of the <a href=\"%s\">official themes</a> instead."
 msgstr ""
 
 #. translators: %s: link URL.
-#: includes/components/class-admin.php:1945
+#: includes/components/class-admin.php:1799
 #, php-format
 msgid "It's been more than 2 weeks since you installed HivePress, that's awesome! If you find it useful, please leave a review on <a href=\"%s\" target=\"_blank\">WordPress.org</a> to help us spread the word."
 msgstr ""
 
 #. translators: %s: link URL.
-#: includes/components/class-admin.php:1960
+#: includes/components/class-admin.php:1814
 #, php-format
 msgid "Great start with HivePress! Check out our <a href=\"%1$s\">premium themes</a> and <a href=\"%2$s\">extensions</a> for more tailored design and functionality."
 msgstr ""
 
 #. translators: %s: terms URL.
-#: includes/components/class-admin.php:1974
+#: includes/components/class-admin.php:1828
 #, php-format
 msgid "Help us make HivePress better by sharing <a href=\"%s\" target=\"_blank\">non-sensitive usage data</a> or dismiss this notice to opt out."
 msgstr ""
 
-#: includes/components/class-admin.php:1974
+#: includes/components/class-admin.php:1828
 msgid "Share Usage Data"
 msgstr ""
 
 #. translators: %s: link URL.
-#: includes/components/class-admin.php:1986
+#: includes/components/class-admin.php:1840
 #, php-format
 msgid "Have you already launched this website? Please submit it to the <a href=\"%s\" target=\"_blank\">HivePress Showcase</a> to inspire others."
 msgstr ""
 
 #. translators: %s: link URL.
-#: includes/components/class-admin.php:1999
+#: includes/components/class-admin.php:1853
 #, php-format
 msgid "Are you a developer familiar with HivePress? Join the <a href=\"%s\" target=\"_blank\">HivePress Experts</a> program to regularly get new clients."
 msgstr ""
 
 #. translators: %s: plugin name.
-#: includes/components/class-admin.php:2131
+#: includes/components/class-admin.php:1985
 #, php-format
 msgid "Deactivate %s"
 msgstr ""
 
 #. translators: %s: link URL.
-#: includes/components/class-admin.php:2160
+#: includes/components/class-admin.php:2014
 #, php-format
 msgid "Thanks for using HivePress ❤️ Your <a href=\"%s\" target=\"_blank\">review</a> matters."
 msgstr ""
@@ -844,14 +838,6 @@ msgstr ""
 #: includes/configs/settings.php:563
 #, php-format
 msgid "Check this option to allow tracking <a href=\"%s\" target=\"_blank\">non-sensitive usage data</a> and help us make HivePress better."
-msgstr ""
-
-#: includes/configs/settings.php:569
-msgid "License Keys"
-msgstr ""
-
-#: includes/configs/settings.php:570
-msgid "Please enter the license keys for purchased themes and extensions, each key on a new line."
 msgstr ""
 
 #: includes/configs/strings.php:17
@@ -1922,10 +1908,8 @@ msgstr ""
 msgid "Select Files"
 msgstr ""
 
-#: includes/fields/class-attachment-upload.php:411
-#: includes/fields/class-attachment-upload.php:413
-#: templates/admin/extensions.php:39
-#: templates/admin/themes.php:25
+#: includes/fields/class-attachment-upload.php:423
+#: includes/fields/class-attachment-upload.php:425
 msgid "Download"
 msgstr ""
 
@@ -2335,59 +2319,59 @@ msgstr ""
 msgid "Summary"
 msgstr ""
 
-#: templates/admin/extensions.php:41
-#: templates/admin/themes.php:27
+#: templates/admin/extensions.php:39
+#: templates/admin/themes.php:25
 msgid "Purchase"
 msgstr ""
 
-#: templates/admin/extensions.php:43
-#: templates/admin/themes.php:29
+#: templates/admin/extensions.php:41
+#: templates/admin/themes.php:27
 msgid "Install"
 msgstr ""
 
-#: templates/admin/extensions.php:48
+#: templates/admin/extensions.php:46
 msgid "Update"
 msgstr ""
 
-#: templates/admin/extensions.php:50
-#: templates/admin/themes.php:34
+#: templates/admin/extensions.php:48
+#: templates/admin/themes.php:32
 msgid "Activate"
 msgstr ""
 
-#: templates/admin/extensions.php:52
+#: templates/admin/extensions.php:50
 msgctxt "extension"
 msgid "Active"
 msgstr ""
 
 #. translators: %s: Discount percentage.
-#: templates/admin/extensions.php:64
+#: templates/admin/extensions.php:62
 #, php-format
 msgid "Save up to %s"
 msgstr ""
 
-#: templates/admin/extensions.php:68
+#: templates/admin/extensions.php:66
 msgid "Docs"
 msgstr ""
 
-#: templates/admin/extensions.php:70
+#: templates/admin/extensions.php:68
 msgctxt "noun"
 msgid "Support"
 msgstr ""
 
 #. translators: %s: extensions number.
-#: templates/admin/extensions.php:81
+#: templates/admin/extensions.php:79
 #, php-format
 msgid "%s Extensions"
 msgstr ""
 
 #. translators: %s: version number.
-#: templates/admin/extensions.php:85
+#: templates/admin/extensions.php:83
 #, php-format
 msgid "Version %s"
 msgstr ""
 
 #. translators: %s: annual price.
-#: templates/admin/extensions.php:99
+#: templates/admin/extensions.php:97
 #, php-format
 msgid "%s / year"
 msgstr ""
@@ -2400,7 +2384,7 @@ msgstr ""
 msgid "Preview"
 msgstr ""
 
-#: templates/admin/themes.php:36
+#: templates/admin/themes.php:34
 msgctxt "theme"
 msgid "Active"
 msgstr ""
